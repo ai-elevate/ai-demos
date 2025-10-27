@@ -1,0 +1,30 @@
+# Core Dependencies
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# OpenAI Integration
+openai>=1.0.0
+
+# Vector Database & Embeddings
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# Data Generation & Processing
+faker>=20.0.0
+
+# Data Science & Analytics
+pandas>=2.0.0
+
+# Jupyter Notebook Support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=7.0.0
+
+# Additional dependencies for ChromaDB
+# (These are typically installed automatically with chromadb, but listed for completeness)
+onnxruntime>=1.16.0
+tokenizers>=0.15.0
+tqdm>=4.65.0
+
+# Optional: Python dotenv for environment variable management
+python-dotenv>=1.0.0
